@@ -1,0 +1,8 @@
+{
+  "sons": [
+    { "id": "trovao", "nome": "Trovão", "categoria": "Natureza", "arquivo": "sons/trovao.wav" },
+    { "id": "buzina_caminhao", "nome": "Buzina de caminhão", "categoria": "Veículos", "arquivo": "sons/buzina_caminhao.wav" },
+    { "id": "sino", "nome": "Sino", "categoria": "Diversos", "arquivo": "sons/sino.wav" },
+    { "id": "bip", "nome": "Bip", "categoria": "Diversos", "arquivo": "sons/bip.wav" }
+  ]
+}
